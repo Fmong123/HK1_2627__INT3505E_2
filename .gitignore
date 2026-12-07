@@ -17,3 +17,7 @@ __pycache__/
 .git-backup/
 .pytest_cache/
 .DS_Store
+
+# Postman Local Mode
+.postman/
+postman/
